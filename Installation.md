@@ -1,10 +1,10 @@
 ## 💾 What to Back Up?
 
-### Backup Locations
+### 📂 Backup Locations
 - External drive
 - Cloud storage
 
-### Items to Back Up Suggestions
+### 📋 Items to Back Up Suggestions
 - Media (Pictures, Screenshots, Videos)
 - Documents & Files
     - Virtual disks
