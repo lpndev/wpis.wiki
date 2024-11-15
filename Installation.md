@@ -1,24 +1,3 @@
-## 💾 What to Back Up?
-
-### 📂 Backup Locations
-- External drive
-- Cloud storage
-
-### 📋 Items to Back Up Suggestions
-- Media (Pictures, Screenshots, Videos)
-- Documents & Files
-    - Virtual disks
-    - Emergency drivers (e.g., Wi-Fi drivers)
-    - Bitwarden password-encrypted vault
-    - WhatsApp chat backups
-    - VSCode settings and extensions
-    - Browser bookmarks, extensions, and settings
-    - Extension settings
-    - Portable apps
-    - Virtual Machines
-    - Game saves and worlds (e.g., Minecraft)
-    - Emulators and their settings
-
 ## 📥 Downloading the ISO
 
 **[Latest from official Microsoft ↗](https://www.microsoft.com/software-download/windows11)**
