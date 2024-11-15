@@ -70,6 +70,8 @@ Using our `autounattend.xml` file, we were able to enable Edge to be uninstalled
 > [!WARNING]
 > **[Does not work on 24H2 ↗](https://github.com/cschneegans/unattend-generator/issues/81)**.
 
+Alternative resource: <https://github.com/ShadowWhisperer/Remove-MS-Edge>
+
 ## 🔄 Update system
 
 First, we should fully update the system, including Microsoft Store apps, before proceeding with any other tasks.
