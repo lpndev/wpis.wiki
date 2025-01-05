@@ -4,4 +4,4 @@ Some resources, such as [Privacy Guides](https://www.privacyguides.org/en/) can 
 
 For those who prefer to keep using Windows while still aiming to secure some level of privacy and control over the firewall, I believe this repository can offer something valuable.
 
-If you’d like to contribute to this repository or create a fork to add your own programs, feel free to do so!
+If you’d like to contribute to this repository, feel free to create a fork!
